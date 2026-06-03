@@ -1,5 +1,4 @@
 import PlanHeader from "./PlanHeader";
-import ProgressBar from "./ProgressBar";
 import Button from "./Button";
 
 
@@ -22,7 +21,13 @@ export default function VideoGeneratorCard() {
           <span>0/2 Videos</span>
         </div>
 
-        <ProgressBar progress={70} />
+        <div className="w-full bg-gray-200 rounded-full h-2">
+          <div
+            className="bg-green-500 h-2 rounded-full transition-all"
+            style={{ width: 70 }}
+          />
+        </div>
+
       </div>
 
     </div>

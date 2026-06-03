@@ -1,24 +1,43 @@
-import ProductImageIcon from "../assets/icons/Frame 2147223772.svg";
+import Button from "./Button";
 
-export default function ProductCard() {
+export default function ProductCard({
+  title,
+  paragraph,
+  image,
+  buttonText,
+}) {
   return (
-    <div className="w-full bg-white rounded-xl shadow-md p-5 flex items-center gap-4">
-      {/* Left Image */}
-      <img
-        src={ProductImageIcon}
-        alt="product"
-        className="w-20 h-20 object-contain"
-      />
+    <div className="w-full bg-gray-100 rounded-xl shadow-md overflow-hidden flex">
+
+      {/* Left Image (Cover) */}
+      <div className="w-40 sm:w-48 h-auto">
+        <img
+          src={image}
+          alt={title}
+          className="w-full h-full object-cover"
+        />
+      </div>
 
       {/* Right Content */}
-      <div className="flex-1">
-        <h2 className="text-lg font-semibold text-gray-800">
-          Generate Stunning AI Videos from Product Image
+      <div className="flex-1 p-5">
+
+        {/* Title */}
+        <h2 className="text-lg font-bold text-gray-800">
+          {title}
         </h2>
 
-        <p className="text-sm text-gray-500 mt-1">
-          Transform your product images into engaging AI-powered videos in seconds.
+        {/* Paragraph */}
+        <p className="text-sm text-gray-600 mt-2">
+          {paragraph}
         </p>
+
+        {/* Button */}
+        <div className="mt-4">
+          <button className="px-4 py-2 bg-black text-white rounded-lg text-sm">
+            {buttonText}
+          </button>
+        </div>
+
       </div>
     </div>
   );
