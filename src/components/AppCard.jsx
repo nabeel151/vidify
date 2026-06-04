@@ -1,64 +1,76 @@
-import Button from "./Button";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
 export default function AppCard({
-    head,
+  heading,
   title,
   description,
   image,
+  bullets,
   buttonText,
-  bullets = [],
+  onNext,
+  onPrev,
 }) {
   return (
-    <div className="w-full bg-gray-100 rounded-xl shadow-md overflow-hidden p-5 relative">
+    <div className="bg-white rounded-xl shadow-md p-5 relative w-full h-[300px] flex flex-col justify-between">
 
-      {/* 3 Dot Menu (Top Right) */}
-      <div className="absolute top-4 right-4 cursor-pointer text-gray-500 hover:text-gray-800">
-        ...
-      </div>
+      {/* Heading */}
+      <h2 className="text-lg font-bold mb-2">
+        {heading}
+      </h2>
 
-      {/* Title */}
-      <h3 className="text-lg font-bold text-gray-800 mb-4">
-        {head}
-      </h3>
+      {/* Content */}
+      <div className="flex gap-4 flex-1 overflow-hidden">
 
-      {/* Content Row */}
-      <div className="flex gap-5 items-start">
+        {/* Image */}
+        <img
+          src={image}
+          alt={title}
+          className="w-96 h-full object-cover rounded flex-shrink-0"
+        />
 
-        {/* Left Image */}
-        <div className="w-64 h-32 flex-shrink-0">
-          <img
-            src={image}
-            alt={title}
-            className="w-full h-full object-cover rounded-lg"
-          />
-        </div>
+        {/* Text */}
+        <div className="flex flex-col flex-1 overflow-hidden">
 
-        {/* Right Content */}
-        <div className="flex-1">
+          <h3 className="text-md font-semibold line-clamp-1">
+            {title}
+          </h3>
 
-          {/* Description */}
-          <p className="text-sm text-gray-600">
-            {title}<br></br>
+          <p className="text-gray-600 text-sm mt-1 line-clamp-2">
             {description}
           </p>
 
-          {/* Bullet Points */}
-          <ul className="mt-3 space-y-1 text-sm text-gray-600">
-            {bullets.map((item, index) => (
-              <li key={index} className="flex items-start gap-2">
-                <span className="text-gray-500 mt-1">•</span>
-                <span>{item}</span>
+          <ul className="mt-2 space-y-1 text-xs text-gray-700 list-disc pl-4">
+            {bullets.slice(0, 3).map((item, index) => (
+              <li key={index} className="line-clamp-1">
+                {item}
               </li>
             ))}
           </ul>
 
-          {/* Button */}
-          <div className="mt-4">
-            <Button text={buttonText} />
-          </div>
+          <button className="mt-auto px-3 py-1.5 bg-black text-white text-sm rounded w-fit">
+            {buttonText}
+          </button>
 
         </div>
       </div>
+
+      {/* Arrows */}
+      <div className="absolute bottom-3 right-3 flex gap-2">
+        <button
+          onClick={onPrev}
+          className="w-8 h-8 rounded-full border flex items-center justify-center hover:bg-gray-100"
+        >
+          <ChevronLeft size={16} />
+        </button>
+
+        <button
+          onClick={onNext}
+          className="w-8 h-8 rounded-full border flex items-center justify-center hover:bg-gray-100"
+        >
+          <ChevronRight size={16} />
+        </button>
+      </div>
+
     </div>
   );
 }

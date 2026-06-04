@@ -1,7 +1,7 @@
 import InfoItem from "./InfoItem";
 
 export default function InfoCard() {
-  const items = [
+  const items =  [
     {
       title: "Documentation",
       description:

@@ -5,7 +5,7 @@ import ProductImage from "../assets/icons/Frame 2147223772.svg";
 import ItemImage from "../assets/icons/Frame 60545.svg";
 import InfoCard from "../components/InfoCard";
 import AppCard from "../components/AppCardSection";
-import BookImage from "../assets/icons/Frame 60544.svg"
+import BookImage from "../assets/icons/Frame 60544.svg";
 
 export default function Home() {
   return (
@@ -13,8 +13,8 @@ export default function Home() {
 
       <PageHeader />
 
-      {/* Main Content Container */}
-      <div className="max-w-3xl mx-auto px-4 py-4 space-y-4">
+      {/* GLOBAL WIDTH WRAPPER */}
+      <div className="max-w-4xl mx-auto px-4 py-4 space-y-4">
 
         <VideoGeneratorCard />
 
@@ -34,14 +34,16 @@ export default function Home() {
           buttonText="Talk to Vidify Expert"
         />
 
+        {/* App Card (NOW SAME WIDTH AS OTHERS) */}
         <AppCard />
 
- <ProductCard
+        <ProductCard
           title="Get our free Shopify SEO guide"
           paragraph="Grab your copy today & discover the secrets to optimizing your Shopify store for search engines"
           image={BookImage}
           buttonText="Get the free eBook"
         />
+
       </div>
     </div>
   );
