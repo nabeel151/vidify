@@ -9,12 +9,12 @@ import BookImage from "../assets/icons/Frame 60544.svg";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-white flex flex-col">
 
       <PageHeader />
 
       {/* GLOBAL WIDTH WRAPPER */}
-      <div className="max-w-4xl mx-auto px-4 py-4 space-y-4">
+    <div className="flex-1 overflow-y-auto px-4 py-4 space-y-4">
 
         <VideoGeneratorCard />
 

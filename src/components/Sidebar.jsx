@@ -2,34 +2,25 @@ import MainMenu from "./Mainmanu";
 import SalesApps from "./SalesApp";
 import BottomMenu from "./Bottommanu";
 
-
 function Sidebar() {
-    return (
-        <aside className="w-64 h-screen bg-gray-100 flex flex-col">
+  return (
+    <aside className="w-80 bg-gray-100 flex flex-col h-full">
 
-            {/* Top Section */}
-            <MainMenu
-                
-            />
+      {/* Top Section */}
+      <MainMenu />
 
-            {/* Middle Section */}
-            <div className="h-screen flex flex-col overflow-hidden">
-                <SalesApps />
-            </div>
+      {/* Flexible Middle Section */}
+      <div className="flex-1 overflow-y-auto">
+        <SalesApps />
+      </div>
 
-            {/* spacing between components */}
-            <div className="mt-6">
+      {/* Bottom Section - Always at Bottom */}
+      <div className="mt-auto">
+        <BottomMenu />
+      </div>
 
-
-                {/* Bottom Section */}
-                <BottomMenu />
-            </div>
-
-
-
-
-        </aside>
-    );
+    </aside>
+  );
 }
 
 export default Sidebar;

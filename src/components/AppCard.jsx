@@ -11,7 +11,7 @@ export default function AppCard({
   onPrev,
 }) {
   return (
-    <div className="bg-white rounded-xl shadow-md p-5 relative w-full h-[300px] flex flex-col justify-between">
+    <div className="bg-gray-100 rounded-xl shadow-md p-5 relative w-full h-[300px] flex flex-col justify-between">
 
       {/* Heading */}
       <h2 className="text-lg font-bold mb-2">

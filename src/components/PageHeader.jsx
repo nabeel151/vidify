@@ -1,6 +1,6 @@
 export default function PageHeader() {
   return (
-    <div className="p-4">
+    <div className="p-4 mt-6">
 
       {/* Heading */}
       <h1 className="text-2xl font-bold text-gray-800 mr-10">

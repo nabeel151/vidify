@@ -9,6 +9,8 @@ import SaleItems from "./SaleItems";
 import { CustomOnlinestoreIcon } from "./icons/CustomOnlinestoreIcon";
 import { CustomePosIcon } from "./icons/CustomePosIcon";
 import { CustomShopIcon } from "./icons/CustomShopIcon";
+import { Link } from "react-router-dom";
+
 function SalesApps() {
   return (
     <div className="px-3 py- border-t border-gray-300">
@@ -43,11 +45,15 @@ function SalesApps() {
       <ul className="space-y-2 text-sm">
         <li className="flex items-center gap-2 bg-white p-2 rounded">
           <ShieldCheck size={16} />
-          Vaily
+          Vidify
         </li>
 
+
+
         <li className="p-2 hover:bg-gray-200 rounded">
-          Generate Video
+          <Link to="/generate-video" className="block w-full">
+            Generate Video
+          </Link>
         </li>
 
         <li className="p-2 hover:bg-gray-200 rounded">

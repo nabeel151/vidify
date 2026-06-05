@@ -1,26 +1,35 @@
 import Header from "./components/Header";
 import Sidebar from "./components/Sidebar";
-import Home from "./Pages/Home"
+import Footer from "./components/Footer";
 
-function App() {
+import Home from "./pages/Home";
+import GenerateVideo from "./pages/GenerateVideo";
+
+import { Routes, Route } from "react-router-dom";
+
+export default function App() {
   return (
     <div className="h-screen flex flex-col">
-      {/* Header */}
+      
       <Header />
 
-      {/* Content Area */}
       <div className="flex flex-1">
-        {/* Sidebar */}
-        <Sidebar />
         
+        <Sidebar />
 
-        {/* Main Content */}
-        <main className="flex-1 p-6 bg-white">
-          <Home />;
-        </main>
+        <div className="flex flex-col flex-1 min-h-0">
+          
+          <main className="flex-1 overflow-y-auto p-10">
+            <Routes>
+              <Route path="/" element={<Home />} />
+              <Route path="/generate-video" element={<GenerateVideo />} />
+            </Routes>
+          </main>
+
+          <Footer />
+
+        </div>
       </div>
     </div>
   );
 }
-
-export default App;
