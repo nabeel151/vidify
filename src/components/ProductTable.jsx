@@ -1,5 +1,5 @@
 import DataTable from "react-data-table-component";
-import { productData } from "../util/productData";
+import { ProductData } from "../util/ProductData";
 
 
 
@@ -78,7 +78,7 @@ export default function ProductTable() {
   return (
     <DataTable
       columns={columns}
-      data={productData}
+      data={ProductData}
       pagination
       highlightOnHover
       responsive
