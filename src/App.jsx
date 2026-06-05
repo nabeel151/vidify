@@ -2,8 +2,8 @@ import Header from "./components/Header";
 import Sidebar from "./components/Sidebar";
 import Footer from "./components/Footer";
 
-import Home from "./pages/Home";
-import GenerateVideo from "./pages/GenerateVideo";
+import Home from "./Pages/Home";
+import GenerateVideo from "./Pages/GenerateVideo";
 
 import { Routes, Route } from "react-router-dom";
 
