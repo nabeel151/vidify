@@ -18,7 +18,7 @@
 //   { name: 'Salary', selector: row => row.salary, right: true },
 // ];
 
-export const productData = [
+export const ProductData = [
   {
     id: 1,
     name: "AI Video Generator",
