@@ -57,7 +57,9 @@ function SalesApps() {
         </li>
 
         <li className="p-2 hover:bg-gray-200 rounded">
-          Subscription Plan
+         <Link to="/subscription-plan" className="block w-full">
+            Subscription Plan
+          </Link>
         </li>
       </ul>
 
