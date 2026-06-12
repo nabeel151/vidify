@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { ProductData, VideoData } from "../util/ProductData";
+import { ProductData, VideoData } from "../util/productData";
 import { Tooltip } from "@heroui/react";
 
 import {
